@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="DocQA: answers from your documents, with the file and page" width="100%"></p>
+<p align="center"><img src="assets/hero.svg" alt="DocQA: answers from your documents, with the file and page" width="100%"></p>
 
 <p align="center"><b>Stop scrolling through long policies and manuals.</b><br>Ask in plain English and check the answer on the page it came from.</p>
 
