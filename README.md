@@ -6,9 +6,12 @@
 
 <br>
 
-<p align="center"><img src="assets/stats.svg" alt="20 of 20 right page in top 3 on a small test, 35 automated tests, 5 file formats, 3 search modes" width="100%"></p>
+<p align="center"><img src="assets/stats.svg" alt="20 of 20 right page in top 3 on a small test, 45 automated tests, 5 file formats, 3 search modes" width="100%"></p>
 
 ## See it in action
+
+<p align="center"><img src="assets/app-screenshot.png" alt="DocQA answering a question about an e-bike manual, citing the file and page" width="100%"></p>
+<p align="center"><sub>Real screenshot with a fictional sample manual.</sub></p>
 
 <p align="center"><img src="assets/demo.svg" alt="Animated illustration: a question about an error code gets an answer citing the manual and page" width="100%"></p>
 
@@ -56,7 +59,7 @@ The questions cover 5 fictional sample documents, were drafted by AI and reviewe
 
 ## Built with
 
-`TypeScript` `Node.js` `Express` `SQLite` `BM25` `bge-small embeddings` `Groq` `Vitest`
+`TypeScript` `Node.js` `Express` `PostgreSQL / SQLite` `BM25` `bge-small embeddings` `Groq` `Vitest`
 
 ## Next steps
 
