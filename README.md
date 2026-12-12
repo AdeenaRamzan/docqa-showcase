@@ -1,47 +1,31 @@
-<p align="center"><img src="assets/banner.svg" alt="DocQA: answers from your own documents, with citations" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="DocQA: answers from your documents, with the file and page" width="100%"></p>
 
-Ask a question about long policies or manuals and get an answer that names the file and page, so you can check it.
+<p align="center"><b>Stop scrolling through long policies and manuals.</b><br>Ask in plain English and check the answer on the page it came from.</p>
 
-> This repository is a showcase. The source code is private; I'm happy to walk through it on a call.
+<p align="center"><sub>Showcase repository. The source code is private; I'm happy to walk through it on a call.</sub></p>
 
-## Features
+<br>
 
-- Reads PDF, DOCX, HTML, TXT and Markdown
-- Cites the file and page behind each answer
-- Designed to say "not found" rather than guess
-- Shows the closest passages if the language model is unreachable
-- Private accounts: each user sees only their own documents and chats
+<p align="center"><img src="assets/features.svg" alt="Cited answers, hybrid search, designed not to guess, private accounts, five file formats, fallback when the model is down" width="100%"></p>
 
 ## How it works
 
-```mermaid
-flowchart TD
-  A[Upload documents] --> B[Split by heading, keep page numbers]
-  B --> C[Ask a question]
-  C --> D[Search by keywords and by meaning]
-  D --> E[Answer with file and page]
-```
+<p align="center"><img src="assets/pipeline.svg" alt="Upload, split by heading, search by keywords and meaning, rank, answer with file and page" width="100%"></p>
 
 ## Results
 
-20 questions over 5 fictional sample documents, drafted by AI and reviewed by me.
+<p align="center"><img src="assets/results.svg" alt="Right page in the top 3: keyword only 18 of 20, hybrid 20 of 20, hybrid with reranker 20 of 20" width="100%"></p>
 
-| Search mode | Right page first | Right page in top 3 |
-|---|---|---|
-| Keyword only | 16/20 | 18/20 |
-| Hybrid | 17/20 | 20/20 |
-| Hybrid + reranker | 17/20 | 20/20 |
-
-This is a small test of search only, not of answer correctness.
+The questions cover 5 fictional sample documents, were drafted by AI and reviewed by me. At first place the gap is one question (16/20 keyword, 17/20 hybrid). This is a small test of search, not of answer correctness.
 
 ## Built with
 
-TypeScript, Node.js, Express, SQLite, BM25, `bge-small` embeddings, Groq and Vitest (35 tests).
+`TypeScript` `Node.js` `Express` `SQLite` `BM25` `bge-small embeddings` `Groq` `Vitest`
 
-## Limitations
+## Next steps
 
-No password reset or backups yet, no OCR for scanned pages, English only, and follow-up questions are searched without earlier context.
+Password reset, backups, OCR for scanned pages, more languages and better follow-up questions.
 
 ---
 
-© 2026 Adeena Ramzan. All rights reserved.
+<p align="center">© 2026 Adeena Ramzan. All rights reserved.</p>
