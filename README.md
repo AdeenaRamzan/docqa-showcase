@@ -1,12 +1,12 @@
 <p align="center"><img src="assets/hero.svg" alt="DocQA: answers from your documents, with the file and page" width="100%"></p>
 
-<p align="center"><b>Stop scrolling through long policies and manuals.</b><br>Ask in plain English and check the answer on the page it came from.</p>
+<p align="center"><b>Stop scrolling through long leases, policies and manuals.</b><br>Ask in plain English and check the answer on the page it came from.</p>
 
 <p align="center"><sub>Showcase repository. The source code is private; I'm happy to walk through it on a call.</sub></p>
 
 <br>
 
-<p align="center"><img src="assets/stats.svg" alt="20 of 20 right page in top 3 on a small test, 45 automated tests, 5 file formats, 3 search modes" width="100%"></p>
+<p align="center"><img src="assets/stats.svg" alt="20 of 20 right page in top 3 on two small test sets, 52 automated tests, 5 file formats, 3 search modes" width="100%"></p>
 
 ## See it in action
 
@@ -22,6 +22,7 @@
 ## Features
 
 <p align="center"><img src="assets/features.svg" alt="Cited answers, hybrid search, designed not to guess, private accounts, five file formats, fallback when the model is down" width="100%"></p>
+<p align="center"><sub>Short follow-up questions such as "and when is it due?" keep the topic of the previous question.</sub></p>
 
 ## How it works
 
@@ -53,9 +54,11 @@
 
 ## Results
 
-<p align="center"><img src="assets/results.svg" alt="Right page in the top 3: keyword only 18 of 20, hybrid 20 of 20, hybrid with reranker 20 of 20" width="100%"></p>
+<p align="center"><img src="assets/results.svg" alt="Right page in the top 3. Real estate: keyword only 18 of 20, hybrid 20 of 20, hybrid with reranker 19 of 20. Workplace: keyword only 18 of 20, hybrid 20 of 20, hybrid with reranker 20 of 20" width="100%"></p>
 
-The questions cover 5 fictional sample documents, were drafted by AI and reviewed by me. At first place the gap is one question (16/20 keyword, 17/20 hybrid). This is a small test of search, not of answer correctness.
+Each test has 20 questions over 5 fictional sample documents. The questions were drafted by AI; the workplace set was reviewed by me. At first place, hybrid search got 17/20 on the workplace set and 16/20 on the real-estate set. These are small tests of search, not of answer correctness.
+
+On the real-estate set I also checked the full answers once in the app: 20 of 20 gave the right fact with the right file and page, and 2 off-topic questions were answered "not found".
 
 ## Built with
 
@@ -63,7 +66,7 @@ The questions cover 5 fictional sample documents, were drafted by AI and reviewe
 
 ## Next steps
 
-Password reset, backups, OCR for scanned pages, more languages and better follow-up questions.
+Shared company workspaces, password reset, backups, OCR for scanned pages and more languages.
 
 ---
 
