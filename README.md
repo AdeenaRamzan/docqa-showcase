@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hero.svg" alt="DocQA: answers from your documents, with the file and page" width="100%"></p>
+<p align="center"><img src="assets/hero.svg" alt="DocQA: answers from your documents, with the file and page. Example: a lease deposit question answered from the lease, page 2" width="100%"></p>
 
 <p align="center"><b>Stop scrolling through long leases, policies and manuals.</b><br>Ask in plain English and check the answer on the page it came from.</p>
 
@@ -10,10 +10,10 @@
 
 ## See it in action
 
-<p align="center"><img src="assets/app-screenshot.png" alt="DocQA answering a question about an e-bike manual, citing the file and page" width="100%"></p>
-<p align="center"><sub>Real screenshot with a fictional sample manual.</sub></p>
+<p align="center"><img src="assets/app-screenshot.png" alt="DocQA answering a question about a lease deposit, citing the lease and page, with the source passage highlighted" width="100%"></p>
+<p align="center"><sub>Real screenshot with fictional sample real-estate documents.</sub></p>
 
-<p align="center"><img src="assets/demo.svg" alt="Animated illustration: a question about an error code gets an answer citing the manual and page" width="100%"></p>
+<p align="center"><img src="assets/demo.svg" alt="Animated illustration: a question about short-term rentals gets an answer citing the building rules and page" width="100%"></p>
 
 ## Why it helps
 
