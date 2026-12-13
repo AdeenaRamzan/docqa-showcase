@@ -56,7 +56,7 @@
 
 <p align="center"><img src="assets/results.svg" alt="Right page in the top 3. Real estate: keyword only 18 of 20, hybrid 20 of 20, hybrid with reranker 19 of 20. Workplace: keyword only 18 of 20, hybrid 20 of 20, hybrid with reranker 20 of 20" width="100%"></p>
 
-Each test has 20 questions over 5 fictional sample documents. The questions were drafted by AI; the workplace set was reviewed by me. At first place, hybrid search got 17/20 on the workplace set and 16/20 on the real-estate set. These are small tests of search, not of answer correctness.
+Each test has 20 questions over 5 fictional sample documents. The questions were drafted by AI and then reviewed manually by me. At first place, hybrid search got 17/20 on the workplace set and 16/20 on the real-estate set. These are small tests of search, not of answer correctness.
 
 On the real-estate set I also checked the full answers once in the app: 20 of 20 gave the right fact with the right file and page, and 2 off-topic questions were answered "not found".
 
